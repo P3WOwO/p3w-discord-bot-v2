@@ -1,0 +1,30 @@
+{
+  "id": "epic-cyberpunk-2077-black-friday-2026",
+  "category": "sales",
+  "title": "Cyberpunk 2077 — скидка 70% в Epic Games Store",
+  "description": "Открытая ролевая игра CD PROJEKT RED в Найт-Сити: история наёмника V и свобода исследования большого города.\n\n**Скидка:** базовая версия — $17.99 вместо $59.99 в США и €17.99 вместо €59.99 в еврозоне. Это базовая игра, без Phantom Liberty. Покупка также даёт косметический предмет Adam Smasher для Fortnite.\n\n**Как получить:** купить базовую версию в Epic Games Store; требуется Epic ID.\n\n**Регион/ограничения:** подтверждены США (USD) и еврозона (EUR). Цены RUB/KZT/UAH не подтверждены. Акция заканчивается 1 декабря 2026 года, 15:00 UTC.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/cyberpunk-2077",
+  "source_url": "https://store.epicgames.com/sales-and-specials/black-friday",
+  "price": "$17.99",
+  "old_price": "$59.99",
+  "discount": "70%",
+  "expires_at": "2026-12-01T15:00:00Z",
+  "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/1091500/header.jpg",
+  "regional_prices": [
+    {
+      "region": "США",
+      "currency": "USD",
+      "price": "17.99",
+      "old_price": "59.99",
+      "discount": "70%"
+    },
+    {
+      "region": "Еврозона",
+      "currency": "EUR",
+      "price": "17.99",
+      "old_price": "59.99",
+      "discount": "70%"
+    }
+  ]
+}
