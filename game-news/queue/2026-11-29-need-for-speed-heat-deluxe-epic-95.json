@@ -1,0 +1,23 @@
+{
+  "id": "epic-need-for-speed-heat-deluxe-black-friday-2026",
+  "category": "sales",
+  "title": "Need for Speed Heat Deluxe Edition — скидка 95% в Epic Games Store",
+  "description": "Уличные гонки в Палм-Сити: днём участвуйте в соревнованиях, ночью уходите от полиции.\n\n**Скидка:** Deluxe Edition за €3.49 вместо €69.99 — минус 95%. Включены четыре машины K.S. Edition, четыре эксклюзивных костюма и бонусы к REP и BANK.\n\n**Как получить:** купить издание в Epic Games Store. Для запуска нужны Epic Games Account, EA Account и EA App; аккаунты требуется связать. Подписка EA Play не нужна.\n\n**Регион/ограничения:** подтверждена еврозона (EUR). Цены RUB/KZT/UAH/USD не подтверждены. Срок — 1 декабря 2026 года, 16:00 UTC.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/need-for-speed-heat-ccbf8d",
+  "source_url": "https://store.epicgames.com/sales-and-specials/black-friday",
+  "price": "€3.49",
+  "old_price": "€69.99",
+  "discount": "95%",
+  "expires_at": "2026-12-01T16:00:00Z",
+  "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/1222680/header.jpg",
+  "regional_prices": [
+    {
+      "region": "Еврозона",
+      "currency": "EUR",
+      "price": "3.49",
+      "old_price": "69.99",
+      "discount": "95%"
+    }
+  ]
+}
