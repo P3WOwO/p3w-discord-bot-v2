@@ -1,0 +1,23 @@
+{
+  "id": "epic-battlefield-4-premium-black-friday-2026",
+  "category": "sales",
+  "title": "Battlefield 4 Premium Edition — скидка 95% в Epic Games Store",
+  "description": "Классический военный шутер DICE с масштабными боями и разрушаемым окружением.\n\n**Скидка:** Premium Edition за $1.99 вместо $39.99 — минус 95%. В комплекте все пять дополнений, 20 карт, 48 заданий, дополнительные режимы и 12 Battlepacks.\n\n**Как получить:** купить издание в Epic Games Store. Для запуска нужны Epic Games Account, EA Account и EA App; аккаунты необходимо связать.\n\n**Регион/ограничения:** подтверждена витрина США (USD). Цены RUB/KZT/UAH/EUR не подтверждены. Срок — 1 декабря 2026 года, 16:00 UTC.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/battlefield-4-412248",
+  "source_url": "https://store.epicgames.com/sales-and-specials/black-friday",
+  "price": "$1.99",
+  "old_price": "$39.99",
+  "discount": "95%",
+  "expires_at": "2026-12-01T16:00:00Z",
+  "image_url": "https://cdn.akamai.steamstatic.com/steam/apps/1238860/header.jpg",
+  "regional_prices": [
+    {
+      "region": "США",
+      "currency": "USD",
+      "price": "1.99",
+      "old_price": "39.99",
+      "discount": "95%"
+    }
+  ]
+}
