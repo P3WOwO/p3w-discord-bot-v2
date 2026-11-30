@@ -1,0 +1,29 @@
+{
+  "id": "borderlands-4-super-deluxe-epic-60-2026-11-30",
+  "category": "sales",
+  "title": "Borderlands 4 Super Deluxe Edition — скидка 60% в Epic",
+  "description": "Super Deluxe Edition лутер-шутера Gearbox включает базовую игру, Bounty Pack Bundle, Ornate Order Pack и Vault Hunter Pack — с двумя дополнительными охотниками и двумя сюжетными сценариями.\n\n**Скидка:** 60%. США — $51.99 вместо $129.99; еврозона — €51.99 вместо €129.99.\n\n**Как получить:** купить Super Deluxe Edition в Epic Games Store. Для сетевой игры и кроссплея требуется SHiFT Account.\n\n**Регион:** подтверждены цены США и еврозоны; цены RUB/KZT/UAH не подтверждены.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/borderlands-4-borderlands-4-super-deluxe-edition-3e78a8",
+  "price": "$51.99 (US)",
+  "old_price": "$129.99 (US)",
+  "discount": "60%",
+  "expires_at": "2026-12-01T16:00:00Z",
+  "image_url": "https://cdn1.epicgames.com/spt-assets/20d989fc07a447b2af3c59e4fd5f49c7/borderlands-4-video-ulex8.png?h=720&quality=medium&resize=1&w=1280",
+  "regional_prices": [
+    {
+      "region": "United States",
+      "currency": "USD",
+      "price": "51.99",
+      "old_price": "129.99",
+      "discount": "60%"
+    },
+    {
+      "region": "Eurozone",
+      "currency": "EUR",
+      "price": "51.99",
+      "old_price": "129.99",
+      "discount": "60%"
+    }
+  ]
+}
