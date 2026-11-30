@@ -32,5 +32,6 @@
       "old_price": "1599",
       "discount": "85%"
     }
-  ]
+  ],
+  "dispatch_retry": 1
 }
