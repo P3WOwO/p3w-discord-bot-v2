@@ -1,0 +1,30 @@
+{
+  "id": "ea-sports-fc-27-ultimate-epic-50-2026-11-30",
+  "category": "sales",
+  "title": "EA SPORTS FC 27 Ultimate Edition — скидка 50% в Epic",
+  "description": "Ultimate Edition футбольного симулятора EA включает 6 000 FC Points, дополнительный слот FUT Player Evolution, трёх ICONs/Heroes и бонусы для карьеры и The Grounds.\n\n**Скидка:** 50%. США — $49.99 вместо $99.99; еврозона — €49.99 вместо €99.99.\n\n**Как получить:** купить издание в Epic Games Store. Для запуска обязательны EA Account и EA App, аккаунты нужно связать. Издание недоступно в Бельгии и Южной Корее и помечено как невозвратное.\n\n**Регион:** подтверждены цены США и еврозоны; цены RUB/KZT/UAH не подтверждены.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/fc-27-ea-sports-fc-27-ultimate-edition-3a15b6",
+  "source_url": "https://store.epicgames.com/news/epic-games-store-black-friday-buyers-guide-2026",
+  "price": "$49.99 (US)",
+  "old_price": "$99.99 (US)",
+  "discount": "50%",
+  "expires_at": "2026-12-01T16:00:00Z",
+  "image_url": "https://cdn1.epicgames.com/spt-assets/b8f94281d22b4f40a91d0f19a37d8a8e/fc-27-video-jsv3b.jpg?h=720&quality=medium&resize=1&w=1280",
+  "regional_prices": [
+    {
+      "region": "United States",
+      "currency": "USD",
+      "price": "49.99",
+      "old_price": "99.99",
+      "discount": "50%"
+    },
+    {
+      "region": "Eurozone",
+      "currency": "EUR",
+      "price": "49.99",
+      "old_price": "99.99",
+      "discount": "50%"
+    }
+  ]
+}
