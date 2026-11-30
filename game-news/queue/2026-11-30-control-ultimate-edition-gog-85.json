@@ -1,0 +1,36 @@
+{
+  "id": "control-ultimate-edition-gog-85-2026-11-30",
+  "category": "sales",
+  "title": "Control Ultimate Edition — скидка 85% на GOG",
+  "description": "Сверхъестественный экшен Remedy. Ultimate Edition включает основную игру и дополнения The Foundation и AWE. Версия GOG без DRM; Galaxy не обязателен.\n\n**Скидка:** 85%. США — $5.99 вместо $39.99; еврозона — €5.99 вместо €39.99; Россия — 239 ₽ вместо 1 599 ₽.\n\n**Как получить:** купить на GOG; игру можно скачать офлайн-установщиком.\n\n**Регион/срок:** подтверждены США, еврозона и Россия. До 3 декабря 2026 года, 09:59 EET (07:59 UTC). Цены KZT/UAH не подтверждены.",
+  "source": "GOG",
+  "url": "https://www.gog.com/en/game/control_ultimate_edition",
+  "price": "$5.99 (US)",
+  "old_price": "$39.99 (US)",
+  "discount": "85%",
+  "expires_at": "2026-12-03T09:59:00+02:00",
+  "image_url": "https://images.gog-statics.com/6e6dbbd1637253394627e72c2b99f39d5c89e160ef07ca0d7823ad7603062496_product_card_v2_mobile_slider_639.jpg",
+  "regional_prices": [
+    {
+      "region": "United States",
+      "currency": "USD",
+      "price": "5.99",
+      "old_price": "39.99",
+      "discount": "85%"
+    },
+    {
+      "region": "Eurozone",
+      "currency": "EUR",
+      "price": "5.99",
+      "old_price": "39.99",
+      "discount": "85%"
+    },
+    {
+      "region": "Russia",
+      "currency": "RUB",
+      "price": "239",
+      "old_price": "1599",
+      "discount": "85%"
+    }
+  ]
+}
