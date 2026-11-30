@@ -1,0 +1,23 @@
+{
+  "id": "strange-antiquities-epic-free-dec-3-2026-11-30",
+  "category": "free",
+  "title": "Strange Antiquities — бесплатная копия на Epic с 3 декабря",
+  "description": "Оккультная puzzle adventure от Bad Viking: управляйте лавкой антиквариата в Undermere, распознавайте артефакты и помогайте местным жителям.\n\n**Раздача:** полная копия навсегда, но акция ещё не началась — старт 3 декабря в 16:00 UTC, окончание 10 декабря в 16:00 UTC.\n\n**Как получить:** войти в Epic Games Store и нажать Get во время акции. Нужен бесплатный Epic ID, подписка не требуется.\n\n**Регион:** обычная цена в витрине США — $17.99; цены и доступность в других регионах отдельно не подтверждены.",
+  "source": "Epic Games Store",
+  "url": "https://store.epicgames.com/p/strange-antiquities-e37660",
+  "source_url": "https://store.epicgames.com/en-US/",
+  "price": "Free from 2026-12-03",
+  "old_price": "$17.99 (US)",
+  "discount": "100% (upcoming)",
+  "expires_at": "2026-12-10T16:00:00Z",
+  "image_url": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1h02j.png?h=720&quality=medium&resize=1&w=1280",
+  "regional_prices": [
+    {
+      "region": "United States",
+      "currency": "USD",
+      "price": "0.00 from Dec 3",
+      "old_price": "17.99",
+      "discount": "100%"
+    }
+  ]
+}
